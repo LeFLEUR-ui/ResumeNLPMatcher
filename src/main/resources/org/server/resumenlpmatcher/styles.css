@@ -1,0 +1,21 @@
+/* Color for first bar series */
+.chart-bar.series0 {
+    -fx-bar-fill: #4285F4;
+}
+
+.chart-bar.series1 {
+    -fx-bar-fill: #DB4437;
+}
+
+.chart-bar.series2 {
+    -fx-bar-fill: #F4B400;
+}
+
+.chart-bar.series3 {
+    -fx-bar-fill: #0F9D58;
+}
+
+.axis {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
